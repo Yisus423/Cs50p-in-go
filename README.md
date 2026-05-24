@@ -1,4 +1,4 @@
-CS50P en Go 🚀
+## CS50P en Go 🚀
 
 Este es un repositorio personal para experimentar y portar los problemas del curso CS50P (Python) de Harvard al lenguaje **Go**.
 
